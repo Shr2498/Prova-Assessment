@@ -1,0 +1,59 @@
+{"level":"info","message":"Starting database seed...","service":"field-service-manager-api","timestamp":"2026-01-06 19:27:20"}
+{"level":"info","message":"Database cleared","service":"field-service-manager-api","timestamp":"2026-01-06 19:27:21"}
+{"level":"info","message":"Created 15 skills","service":"field-service-manager-api","timestamp":"2026-01-06 19:27:21"}
+{"level":"info","message":"Created 5 work areas","service":"field-service-manager-api","timestamp":"2026-01-06 19:27:21"}
+{"level":"info","message":"Created 5 customers","service":"field-service-manager-api","timestamp":"2026-01-06 19:27:21"}
+{"level":"info","message":"Created 5 technicians","service":"field-service-manager-api","timestamp":"2026-01-06 19:27:22"}
+{"level":"info","message":"Created 25 working hours records","service":"field-service-manager-api","timestamp":"2026-01-06 19:27:22"}
+{"level":"info","message":"Created 6 appointments","service":"field-service-manager-api","timestamp":"2026-01-06 19:27:22"}
+{"level":"info","message":"Server running in development mode on port 3001","service":"field-service-manager-api","timestamp":"2026-01-06 19:27:25"}
+{"level":"info","message":"PostgreSQL Connected via Prisma","service":"field-service-manager-api","timestamp":"2026-01-06 19:27:25"}
+{"level":"info","message":"Starting database seed...","service":"field-service-manager-api","timestamp":"2026-01-06 19:27:46"}
+{"level":"info","message":"Database cleared","service":"field-service-manager-api","timestamp":"2026-01-06 19:27:46"}
+{"level":"info","message":"Created 15 skills","service":"field-service-manager-api","timestamp":"2026-01-06 19:27:46"}
+{"level":"info","message":"Created 5 work areas","service":"field-service-manager-api","timestamp":"2026-01-06 19:27:46"}
+{"level":"info","message":"Created 5 customers","service":"field-service-manager-api","timestamp":"2026-01-06 19:27:46"}
+{"level":"info","message":"Created 5 technicians","service":"field-service-manager-api","timestamp":"2026-01-06 19:27:47"}
+{"level":"info","message":"Created 25 working hours records","service":"field-service-manager-api","timestamp":"2026-01-06 19:27:47"}
+{"level":"info","message":"Created 6 appointments","service":"field-service-manager-api","timestamp":"2026-01-06 19:27:47"}
+{"ip":"::ffff:172.19.0.1","level":"error","message":"Error: Not Found - /api/v1/auth/login","method":"POST","service":"field-service-manager-api","stack":"Error: Not Found - /api/v1/auth/login\n    at notFound (/app/src/middleware/errorHandler.js:82:17)\n    at Layer.handle [as handle_request] (/app/node_modules/express/lib/router/layer.js:95:5)\n    at trim_prefix (/app/node_modules/express/lib/router/index.js:328:13)\n    at /app/node_modules/express/lib/router/index.js:286:9\n    at Function.process_params (/app/node_modules/express/lib/router/index.js:346:12)\n    at next (/app/node_modules/express/lib/router/index.js:280:10)\n    at /app/node_modules/express/lib/router/index.js:646:15\n    at next (/app/node_modules/express/lib/router/index.js:265:14)\n    at Function.handle (/app/node_modules/express/lib/router/index.js:175:3)\n    at router (/app/node_modules/express/lib/router/index.js:47:12)","timestamp":"2026-01-06 19:34:29","url":"/api/v1/auth/login"}
+{"level":"info","message":"Customer logged in: john.doe@email.com","service":"field-service-manager-api","timestamp":"2026-01-06 19:34:43"}
+{"level":"info","message":"Customer logged in: john.doe@email.com","service":"field-service-manager-api","timestamp":"2026-01-06 19:34:49"}
+{"level":"error","message":"Error adding assignment job: Reached the max retries per request limit (which is 20). Refer to \"maxRetriesPerRequest\" option for details.","service":"field-service-manager-api","stack":"MaxRetriesPerRequestError: Reached the max retries per request limit (which is 20). Refer to \"maxRetriesPerRequest\" option for details.\n    at Socket.<anonymous> (/app/node_modules/ioredis/built/redis/event_handler.js:207:37)\n    at Object.onceWrapper (node:events:634:26)\n    at Socket.emit (node:events:519:28)\n    at TCP.<anonymous> (node:net:346:12)","timestamp":"2026-01-06 19:38:18"}
+{"level":"error","message":"Error scheduling appointment assignment: Reached the max retries per request limit (which is 20). Refer to \"maxRetriesPerRequest\" option for details.","service":"field-service-manager-api","stack":"MaxRetriesPerRequestError: Reached the max retries per request limit (which is 20). Refer to \"maxRetriesPerRequest\" option for details.\n    at Socket.<anonymous> (/app/node_modules/ioredis/built/redis/event_handler.js:207:37)\n    at Object.onceWrapper (node:events:634:26)\n    at Socket.emit (node:events:519:28)\n    at TCP.<anonymous> (node:net:346:12)","timestamp":"2026-01-06 19:38:18"}
+{"ip":"::ffff:172.19.0.1","level":"error","message":"Error: Reached the max retries per request limit (which is 20). Refer to \"maxRetriesPerRequest\" option for details.","method":"POST","service":"field-service-manager-api","stack":"MaxRetriesPerRequestError: Reached the max retries per request limit (which is 20). Refer to \"maxRetriesPerRequest\" option for details.\n    at Socket.<anonymous> (/app/node_modules/ioredis/built/redis/event_handler.js:207:37)\n    at Object.onceWrapper (node:events:634:26)\n    at Socket.emit (node:events:519:28)\n    at TCP.<anonymous> (node:net:346:12)","timestamp":"2026-01-06 19:38:18","url":"/api/v1/appointments"}
+{"level":"info","message":"PostgreSQL connection closed through app termination","service":"field-service-manager-api","timestamp":"2026-01-06 19:41:18"}
+{"level":"info","message":"Starting database seed...","service":"field-service-manager-api","timestamp":"2026-01-06 19:41:27"}
+{"level":"info","message":"Database cleared","service":"field-service-manager-api","timestamp":"2026-01-06 19:41:28"}
+{"level":"info","message":"Created 15 skills","service":"field-service-manager-api","timestamp":"2026-01-06 19:41:28"}
+{"level":"info","message":"Created 5 work areas","service":"field-service-manager-api","timestamp":"2026-01-06 19:41:28"}
+{"level":"info","message":"Created 5 customers","service":"field-service-manager-api","timestamp":"2026-01-06 19:41:29"}
+{"level":"info","message":"Created 5 technicians","service":"field-service-manager-api","timestamp":"2026-01-06 19:41:29"}
+{"level":"info","message":"Created 25 working hours records","service":"field-service-manager-api","timestamp":"2026-01-06 19:41:29"}
+{"level":"info","message":"Created 6 appointments","service":"field-service-manager-api","timestamp":"2026-01-06 19:41:29"}
+{"level":"info","message":"Server running in development mode on port 3001","service":"field-service-manager-api","timestamp":"2026-01-06 19:41:32"}
+{"level":"info","message":"PostgreSQL Connected via Prisma","service":"field-service-manager-api","timestamp":"2026-01-06 19:41:32"}
+{"level":"info","message":"Customer logged in: john.doe@email.com","service":"field-service-manager-api","timestamp":"2026-01-06 19:41:50"}
+{"level":"info","message":"Assignment job added for appointment: cmk2zwwix00013snvihgue8lp, Job ID: 1","service":"field-service-manager-api","timestamp":"2026-01-06 19:41:50"}
+{"level":"info","message":"Assignment scheduled for appointment: cmk2zwwix00013snvihgue8lp with 5000ms delay","service":"field-service-manager-api","timestamp":"2026-01-06 19:41:50"}
+{"level":"info","message":"New appointment created: cmk2zwwix00023snvbvmq0ycg","service":"field-service-manager-api","timestamp":"2026-01-06 19:41:50"}
+{"level":"info","message":"Processing assignment for appointment: cmk2zwwix00013snvihgue8lp","service":"field-service-manager-api","timestamp":"2026-01-06 19:41:55"}
+{"level":"info","message":"Appointment cmk2zwwix00013snvihgue8lp assigned to technician TECH001","service":"field-service-manager-api","timestamp":"2026-01-06 19:41:56"}
+{"level":"info","message":"Sending assignment notifications for appointment: cmk2zwwix00013snvihgue8lp","service":"field-service-manager-api","timestamp":"2026-01-06 19:41:56"}
+{"level":"info","message":"[MOCK] SMS notification sent to technician cmk2zwfzx000u2vnvc1bx47n3","service":"field-service-manager-api","timestamp":"2026-01-06 19:41:56"}
+{"level":"info","message":"[MOCK] Email notification sent to customer cmk2zwfma000l2vnveg2s4q9l","service":"field-service-manager-api","timestamp":"2026-01-06 19:41:56"}
+{"appointmentId":"cmk2zwwix00013snvihgue8lp","assignedAt":"2026-01-06T19:41:56.007Z","level":"info","message":"Job 1 completed:","service":"field-service-manager-api","technicianId":"cmk2zwfzx000u2vnvc1bx47n3","timestamp":"2026-01-06 19:41:56"}
+{"appointmentId":"cmk2zwwix00013snvihgue8lp","level":"info","message":"Job 2 completed:","notificationsSent":["technician_sms","customer_email"],"service":"field-service-manager-api","timestamp":"2026-01-06 19:41:56"}
+{"level":"info","message":"Customer logged in: john.doe@email.com","service":"field-service-manager-api","timestamp":"2026-01-06 19:43:06"}
+{"0":{"location":"params","msg":"Invalid value","path":"id","type":"field","value":"cmk2zwwix00013snvihgue8lp"},"level":"warn","message":"Validation errors:","service":"field-service-manager-api","timestamp":"2026-01-06 19:43:06"}
+{"level":"info","message":"Customer logged in: john.doe@email.com","service":"field-service-manager-api","timestamp":"2026-01-06 19:43:33"}
+{"0":{"location":"params","msg":"Invalid value","path":"id","type":"field","value":"cmk2zwwix00013snvihgue8lp"},"level":"warn","message":"Validation errors:","service":"field-service-manager-api","timestamp":"2026-01-06 19:43:33"}
+{"level":"info","message":"PostgreSQL connection closed through app termination","service":"field-service-manager-api","timestamp":"2026-01-06 19:43:49"}
+{"level":"info","message":"Starting database seed...","service":"field-service-manager-api","timestamp":"2026-01-06 19:43:54"}
+{"level":"info","message":"Database cleared","service":"field-service-manager-api","timestamp":"2026-01-06 19:43:54"}
+{"level":"info","message":"Created 15 skills","service":"field-service-manager-api","timestamp":"2026-01-06 19:43:54"}
+{"level":"info","message":"Created 5 work areas","service":"field-service-manager-api","timestamp":"2026-01-06 19:43:54"}
+{"level":"info","message":"Created 5 customers","service":"field-service-manager-api","timestamp":"2026-01-06 19:43:55"}
+{"level":"info","message":"Created 5 technicians","service":"field-service-manager-api","timestamp":"2026-01-06 19:43:55"}
+{"level":"info","message":"Created 25 working hours records","service":"field-service-manager-api","timestamp":"2026-01-06 19:43:55"}
+{"level":"info","message":"Created 6 appointments","service":"field-service-manager-api","timestamp":"2026-01-06 19:43:56"}
